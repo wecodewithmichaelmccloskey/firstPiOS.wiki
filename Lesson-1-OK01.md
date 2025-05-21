@@ -1,5 +1,3 @@
-# Lesson 1 OK01
-
 The first lesson found [here](https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/ok01.html) describes how to light the OK LED on the Raspberry Pi v1. Slight changes had to be made to the original code to get the program to run on the Raspberry Pi Zero W. As mentioned in the lesson, the name of the LED being referred to in the lesson has changed from OK to ACT. The GPIO pin which controls the ACT LED has changed from the 16th pin to the 47th pin. This was found [here](https://forums.raspberrypi.com/viewtopic.php?t=194262). In order to determine the registers that had to be updated, a few things must be kept in mind.
 
 The GPIO controlling the LED pin is a peripheral, so addressing must adhere to the convention stated in the manual here:
